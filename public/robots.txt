@@ -12,3 +12,5 @@ Allow: /
 
 User-agent: *
 Allow: /
+
+Sitemap: https://stefan-badev-portfolio.netlify.app/sitemap.xml
