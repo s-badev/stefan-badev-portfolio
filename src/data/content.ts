@@ -669,8 +669,8 @@ export const certificates: Certificate[] = [
   {
     n: 0,
     title: "AI Basics",
-    month: { en: "November 2024", bg: "ноември 2024" },
-    shortMonth: { en: "Nov 2024", bg: "ноем. 2024" },
+    month: { en: "October 2024", bg: "октомври 2024" },
+    shortMonth: { en: "Oct 2024", bg: "окт. 2024" },
     topics: {
       en: "Introduction to AI tools · prompt engineering basics · image, video and audio generation",
       bg: "Въведение в AI инструментите · основи на prompt engineering · изображения, видео и аудио",
@@ -754,7 +754,7 @@ export const learning: JourneyItem[] = [
     note: { en: "Software University", bg: "Софтуерен университет" },
   },
   {
-    years: { en: "Nov 2024 – Apr 2026", bg: "ноем. 2024 – апр. 2026" },
+    years: { en: "Oct 2024 – Apr 2026", bg: "окт. 2024 – апр. 2026" },
     title: { en: "SoftUni AI courses", bg: "AI курсове в SoftUni" },
     note: {
       en: "Nine certificates at 6.00 / 6.00 and one honorable mention, from AI basics to full-stack apps",
