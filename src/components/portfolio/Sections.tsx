@@ -312,7 +312,8 @@ export function Certificates({ onOpen }: { onOpen: (index: number) => void }) {
             <div>
               <h3>{item.title}</h3>
               <p className="cmeta">
-                {item.month[lang]} · <b>6.00 / 6.00</b>
+                {item.month[lang]} · {item.mentionGrade && `${c.mention} · `}
+                <b>{item.mentionGrade ?? "6.00"} / 6.00</b>
               </p>
               <p className="ctop">{item.topics[lang]}</p>
               <p className="clinks">

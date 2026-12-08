@@ -42,7 +42,7 @@ export function CertificateViewer({
       }}
     >
       <div className="lb-top">
-        <div className="eyebrow">{tr.certs.viewer}</div>
+        <div className="eyebrow">{c.mentionGrade ? tr.certs.viewerMention : tr.certs.viewer}</div>
         <button
           className="x"
           type="button"
@@ -61,7 +61,7 @@ export function CertificateViewer({
             alt={`${tr.certs.alt} ${c.title}`}
           />
           <p className="lb-line">
-            {c.month[lang]} · 6.00 / 6.00 ·{" "}
+            {c.month[lang]} · {c.mentionGrade ?? "6.00"} / 6.00 ·{" "}
             <ExtLink href={c.verifyUrl}>{tr.certs.verifyLong} ↗</ExtLink>
           </p>
           <div className="lb-nav">

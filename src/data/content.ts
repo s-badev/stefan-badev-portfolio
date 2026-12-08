@@ -562,6 +562,8 @@ export type Certificate = {
   shortMonth: Localized;
   topics: Localized;
   verifyUrl: string;
+  /** Set for an honorable mention, which is not a 6.00 certificate. */
+  mentionGrade?: string;
   related?: { id: string; label: string };
 };
 
@@ -664,6 +666,18 @@ export const certificates: Certificate[] = [
     },
     verifyUrl: cert(2415, "6c876d61"),
   },
+  {
+    n: 0,
+    title: "AI Basics",
+    month: { en: "November 2024", bg: "ноември 2024" },
+    shortMonth: { en: "Nov 2024", bg: "ноем. 2024" },
+    topics: {
+      en: "Introduction to AI tools · prompt engineering basics · image, video and audio generation",
+      bg: "Въведение в AI инструментите · основи на prompt engineering · изображения, видео и аудио",
+    },
+    verifyUrl: cert(597, "6ec25081"),
+    mentionGrade: "5.93",
+  },
 ];
 
 /* ---------- journey ---------- */
@@ -743,8 +757,8 @@ export const learning: JourneyItem[] = [
     years: { en: "Nov 2024 – Apr 2026", bg: "ноем. 2024 – апр. 2026" },
     title: { en: "SoftUni AI courses", bg: "AI курсове в SoftUni" },
     note: {
-      en: "Nine courses, each 6.00 / 6.00, from prompt engineering to full-stack apps",
-      bg: "Девет курса, всеки с 6.00 / 6.00: от prompt engineering до full-stack приложения",
+      en: "Nine certificates at 6.00 / 6.00 and one honorable mention, from AI basics to full-stack apps",
+      bg: "Девет сертификата с 6.00 / 6.00 и една почетна грамота: от основите на AI до full-stack приложения",
     },
     now: true,
   },
@@ -845,13 +859,15 @@ export const t = {
       eyebrow: "Learning",
       title: "Certificates",
       intro:
-        "Nine SoftUni AI courses, November 2024 to April 2026, each completed with 6.00 / 6.00. Every certificate can be checked online.",
+        "Nine SoftUni AI certificates, November 2024 to April 2026, each with 6.00 / 6.00, plus an honorable mention from the introductory course. All can be checked online.",
       enlarge: "Enlarge certificate:",
       alt: "Certificate:",
       verify: "Verify",
       verifyLong: "Verify on softuni.bg",
       related: "Related:",
       viewer: "SoftUni AI certificate",
+      viewerMention: "SoftUni AI honorable mention",
+      mention: "Honorable mention",
       close: "Close preview",
       previous: "Previous",
       next: "Next",
@@ -987,13 +1003,15 @@ export const t = {
       eyebrow: "Обучение",
       title: "Сертификати",
       intro:
-        "Девет AI курса в SoftUni от ноември 2024 до април 2026, всеки завършен с 6.00 / 6.00. Всеки сертификат може да се провери онлайн.",
+        "Девет AI сертификата от SoftUni от ноември 2024 до април 2026, всеки с 6.00 / 6.00, плюс почетна грамота от въвеждащия курс. Всичко може да се провери онлайн.",
       enlarge: "Увеличи сертификата:",
       alt: "Сертификат:",
       verify: "Провери",
       verifyLong: "Провери в softuni.bg",
       related: "Свързан проект:",
       viewer: "AI сертификат от SoftUni",
+      viewerMention: "Почетна грамота от SoftUni",
+      mention: "Почетна грамота",
       close: "Затвори прегледа",
       previous: "Предишен",
       next: "Следващ",

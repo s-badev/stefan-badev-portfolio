@@ -86,10 +86,10 @@ function Index() {
     localStorage.setItem("lang", l);
   };
 
-  // Shareable links: #cert-1 … #cert-9.
+  // Shareable links: #cert-1 … #cert-10.
   useEffect(() => {
     const open = () => {
-      const match = /^#cert-(\d)$/.exec(window.location.hash);
+      const match = /^#cert-(\d+)$/.exec(window.location.hash);
       const index = match ? Number(match[1]) - 1 : -1;
       if (index >= 0 && index < certificates.length) setCertificate(index);
     };

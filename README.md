@@ -34,7 +34,7 @@
 - **Five featured projects** and **seven more builds** with stacks and links.
 - **Run workflow demos** for four projects: simulated walkthroughs with sample data, with no AI calls.
 - **Stack and languages** in one block under the key figures.
-- **Nine certificates** with an enlarged view and verification links (`/#cert-1` … `/#cert-9`).
+- **Nine certificates and one honorable mention** with an enlarged view and verification links (`/#cert-1` … `/#cert-10`).
 - **English and Bulgarian** content. The language switch remembers the choice in the browser.
 - **Desktop sidebar and mobile menu** with an active section indicator on desktop.
 
