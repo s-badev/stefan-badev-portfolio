@@ -1,5 +1,7 @@
 # 💼 Stefan Badev — AI, Automation & Full-Stack Portfolio
 
+**Live site:** https://stefan-badev-portfolio.netlify.app/
+
 [![Explore the projects](https://img.shields.io/badge/Portfolio-12%20Projects-183858?style=for-the-badge)](#-project-showcase)
 [![English CV](https://img.shields.io/badge/CV-English%20PDF-9E772A?style=for-the-badge)](public/cv/stefan-badev-cv-en.pdf)
 
