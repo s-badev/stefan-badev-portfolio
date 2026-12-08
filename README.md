@@ -1,6 +1,6 @@
 # 💼 Stefan Badev — AI, Automation & Full-Stack Portfolio
 
-[![Explore the projects](https://img.shields.io/badge/Portfolio-8%20Projects-183858?style=for-the-badge)](#-project-showcase)
+[![Explore the projects](https://img.shields.io/badge/Portfolio-12%20Projects-183858?style=for-the-badge)](#-project-showcase)
 [![English CV](https://img.shields.io/badge/CV-English%20PDF-9E772A?style=for-the-badge)](public/cv/stefan-badev-cv-en.pdf)
 
 [![React 19](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)](https://react.dev/)
@@ -10,17 +10,17 @@
 [![Tailwind CSS 4](https://img.shields.io/badge/Tailwind%20CSS-4-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![BG / EN](https://img.shields.io/badge/Interface-BG%20%2F%20EN-145E75)](#-highlights)
 
-> **Стефан Бадев · AI интеграции, автоматизации и full-stack разработка.** Двуезично портфолио с осем проекта. В него има RAG асистент за PDF документи, многоагентен workflow с човешки преглед, автоматизации с Make и Zapier и три уеб приложения.
+> **Стефан Бадев · AI интеграции, автоматизации и full-stack разработка.** Двуезично портфолио с 12 проекта: RAG асистент за PDF документи, многоагентен workflow с човешки преглед, n8n и Make автоматизации, уеб приложения и 9 AI сертификата от SoftUni.
 
-**Stefan Badev’s portfolio** covers eight projects across AI integrations, workflow automation and web development. The case studies explain the problem, how each project works and which tools it uses. Where available, they link to source code, Google Colab notebooks, live demos or workflow screenshots.
+**Stefan Badev’s portfolio** shows five featured projects and seven smaller builds across AI integrations, workflow automation and web development, plus nine verifiable SoftUni AI certificates. Where available, projects link to source code, Google Colab notebooks and live demos.
 
 ---
 
 ## 🖼️ Screenshots
 
-| Desktop portfolio | Automation case study |
+| Overview | More builds |
 | --- | --- |
-| ![Desktop portfolio with a profile sidebar and the PDF AI Assistant case study](docs/screenshots/portfolio-desktop.webp) | ![Automation Work section showing the Make email workflow](docs/screenshots/automation-desktop.webp) |
+| ![Desktop overview with the profile sidebar, headline and key figures](docs/screenshots/portfolio-desktop.webp) | ![More builds section with project cards](docs/screenshots/projects-desktop.webp) |
 
 <p align="center">
   <img src="docs/screenshots/portfolio-mobile-bg.webp" alt="Bulgarian portfolio on a mobile screen" width="260" /><br />
@@ -31,23 +31,31 @@
 
 ## ✨ Highlights
 
-- **Eight projects** with problem statements, workflows, technologies and supporting links or screenshots.
-- **English and Bulgarian** content on the same page. The language switch remembers the choice in the browser.
-- **Desktop sidebar and mobile layout** with anchor navigation and an active section indicator on desktop.
-- **English CV** available to preview or download as a PDF.
+- **Five featured projects** and **seven more builds** with stacks and links.
+- **Run workflow demos** for four projects: simulated walkthroughs with sample data, with no AI calls.
+- **Stack and languages** in one block under the key figures.
+- **Nine certificates and one honorable mention** with an enlarged view and verification links (`/#cert-1` … `/#cert-10`).
+- **English and Bulgarian** content. The language switch remembers the choice in the browser.
+- **Desktop sidebar and mobile menu** with an active section indicator on desktop.
 
 ## 🧩 Project Showcase
 
 | Project | What it demonstrates | Links |
 | --- | --- | --- |
-| **PDF AI Assistant** | Document ingestion, OpenAI embeddings, ChromaDB retrieval and answers grounded in PDF content | [Code](https://github.com/s-badev/pdf-ai-assistant-rag) |
+| **PDF AI Assistant** | Document ingestion, OpenAI embeddings, ChromaDB retrieval and grounded answers | [Code](https://github.com/s-badev/pdf-ai-assistant-rag) |
 | **AI Career Project Strategist** | A stateful LangGraph workflow with career analysis, project design and human review | [Code](https://github.com/s-badev/ai-career-project-strategist-langgraph) |
-| **AI Email Automation — Make** | Email processing with OpenAI, structured logging in Google Sheets and notifications in Discord and Telegram | [Workflow](src/assets/make-workflow.webp) |
-| **Zapier Inbox Alert Bot** | Gmail-triggered alerts and spreadsheet logging with Zapier | [Workflow](src/assets/zapier-inbox-workflow.webp) |
-| **Zapier Vitamin Consultant Chatbot** | A product knowledge base and lead capture using Zapier Tables and Google Sheets | [Workflow](src/assets/zapier-vitamin-workflow.webp) |
+| **Daily Quote Image** | An n8n workflow with Gemini text and images, Slack delivery and manual posting | — |
 | **Chefo’s Recipes** | A recipe platform with Next.js, Expo, PostgreSQL and role-based access | [Code](https://github.com/s-badev/chefos-recipes-fullstack) · [Demo](https://chefos-recipes.netlify.app) |
-| **FreshBox** | A demo shop with product search, a cart, checkout and product administration backed by Supabase | [Code](https://github.com/s-badev/FreshBox) · [Demo](https://freshbox-bg.netlify.app) |
-| **BookBuddy** | A personal reading tracker with a library, progress and browser storage | [Code](https://github.com/s-badev/BookBuddy) · [Demo](https://bookbuddy-bg.netlify.app/) |
+| **Na Peykata** | A Bulgarian web app with illustrated characters, voting and quote cards | [Code](https://github.com/s-badev/na-peykata) · [Demo](https://na-peykata.netlify.app/) |
+| **Bulgaria through the Year** | A WebGL2 living photograph of Sofia that follows time, season and weather | [Code](https://github.com/s-badev/bulgaria-through-the-year) · [Demo](https://bulgaria-through-the-year.vercel.app) |
+| **Chefo Books** | An illustrated book library with a page-flip reader | [Code](https://github.com/s-badev/chefo-books) · [Demo](https://chefo-book.netlify.app) |
+| **Chefo — Visual Worlds** | A bilingual photography and AI visual story portfolio | [Code](https://github.com/s-badev/chefo-visual-worlds) · [Demo](https://chefo-visual-worlds.vercel.app) |
+| **Sunny Beach & Beyond** | A bilingual coastal travel guide with a map and route builder | [Code](https://github.com/s-badev/sunny-beach-beyond) |
+| **BookBuddy** | A personal reading tracker with progress and browser storage | [Code](https://github.com/s-badev/BookBuddy) · [Demo](https://bookbuddy-bg.netlify.app/) |
+| **Oracul** | A Bulgarian tarot and crystals almanac | [Code](https://github.com/s-badev/oracul-taro) · [Demo](https://oracul-taro.lovable.app/) |
+| **AI Email Automation — Make** | Email processing with OpenAI, Google Sheets logging and notifications | [Workflow](src/assets/make-workflow.webp) |
+
+Two Zapier coursework automations are mentioned on the page: [inbox alerts](src/assets/zapier-inbox-workflow.webp) and a [product chatbot](src/assets/zapier-vitamin-workflow.webp).
 
 ---
 
@@ -55,13 +63,13 @@
 
 | Section | Page anchor | Contents |
 | --- | --- | --- |
-| AI Projects | `/#ai` | RAG and LangGraph case studies with code and Colab notebooks |
-| Web Projects | `/#web` | Recipe platform, demo shop and reading tracker |
-| Automation Work | `/#automation` | Make and Zapier workflows with screenshots |
-| How I Work | `/#how` | Approach to building, testing and documenting projects |
-| Journey | `/#journey` | Professional background and transition into AI development |
-| CV | `/#cv` | English CV preview and download |
-| Contact | `/#contact` | Contact details and professional profiles |
+| Overview | `/#overview` | Headline and key figures |
+| Featured | `/#featured` | Five case studies |
+| More builds | `/#lab` | Smaller projects and the Make automation |
+| Certificates | `/#certificates` | SoftUni AI certificates |
+| How I Work | `/#how` | Plan, build with AI, review and test |
+| Journey | `/#journey` | Career and learning timelines |
+| Contact | `/#contact` | Contact details, profiles and CV |
 
 ---
 
@@ -71,12 +79,13 @@ The portfolio uses one server-rendered TanStack Start route. The project entries
 
 | Path | Responsibility |
 | --- | --- |
-| [`src/routes/index.tsx`](src/routes/index.tsx) | Portfolio layout, sections, language switch and page metadata |
-| [`src/data/content.ts`](src/data/content.ts) | Project entries, translations, CV metadata and timeline |
+| [`src/routes/index.tsx`](src/routes/index.tsx) | Page composition, language state and page metadata |
+| [`src/components/portfolio/`](src/components/portfolio) | Navigation, sections, workflow demos and dialogs |
+| [`src/data/content.ts`](src/data/content.ts) | Projects, certificates, timelines, demo steps and translations |
 | [`src/routes/__root.tsx`](src/routes/__root.tsx) | HTML shell, shared metadata and error views |
 | [`src/server.ts`](src/server.ts) | Server entry and fallback page for rendering errors |
-| [`src/styles.css`](src/styles.css) | Design tokens, typography and responsive styles |
-| [`public/cv/`](public/cv) and [`src/assets/`](src/assets) | English CV PDF and workflow images |
+| [`src/styles.css`](src/styles.css) | Design tokens, components and responsive styles |
+| [`public/`](public) | CV, portrait, project screenshots, certificates and share image |
 
 ## 🧰 Technology Stack
 
@@ -84,7 +93,7 @@ The portfolio uses one server-rendered TanStack Start route. The project entries
 | --- | --- |
 | Application | React 19, TanStack Start, TanStack Router |
 | Language and build | TypeScript 5, Vite 8 |
-| Styling | Tailwind CSS 4, IBM Plex Sans and IBM Plex Mono |
+| Styling | Plain CSS design system (Tailwind CSS 4 for error views), IBM Plex Sans and Mono |
 | Server build | Nitro via the Lovable Vite configuration |
 | Tooling | Bun lockfile, ESLint, Prettier, Vitest |
 
@@ -112,10 +121,10 @@ The project is connected to Lovable. The [Lovable editor](https://lovable.dev/pr
 
 ## 🧪 Quick Test Guide
 
-1. Open `/` and jump from the desktop sidebar to AI Projects, Web Projects and Automation Work.
-2. Switch to **БГ**, reload and check that Bulgarian stays selected.
-3. Open an AI case study’s code or Colab link and preview or download the English CV.
-4. On mobile, check that the profile and case studies appear in a single column.
+1. Open `/` and jump from the desktop sidebar to Featured, More builds and Certificates.
+2. Switch to **BG**, reload and check that Bulgarian stays selected.
+3. Run a workflow demo and enlarge a certificate.
+4. On mobile, check the menu and that content appears in a single column.
 
 ---
 
