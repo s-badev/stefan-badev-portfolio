@@ -33,7 +33,7 @@
 
 - **Five featured projects** and **seven more builds** with stacks and links.
 - **Run workflow demos** for four projects: simulated walkthroughs with sample data, with no AI calls.
-- **Recruiter Mode:** a 60-second summary with contacts and CV on top (`/#recruiter`).
+- **Stack and languages** in one block under the key figures.
 - **Nine certificates** with an enlarged view and verification links (`/#cert-1` … `/#cert-9`).
 - **English and Bulgarian** content. The language switch remembers the choice in the browser.
 - **Desktop sidebar and mobile menu** with an active section indicator on desktop.
@@ -123,7 +123,7 @@ The project is connected to Lovable. The [Lovable editor](https://lovable.dev/pr
 
 1. Open `/` and jump from the desktop sidebar to Featured, More builds and Certificates.
 2. Switch to **BG**, reload and check that Bulgarian stays selected.
-3. Run a workflow demo, open Recruiter Mode and enlarge a certificate.
+3. Run a workflow demo and enlarge a certificate.
 4. On mobile, check the menu and that content appears in a single column.
 
 ---

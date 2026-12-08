@@ -1,4 +1,4 @@
-import type { ReactNode } from "react";
+import { Fragment, type ReactNode } from "react";
 import {
   career,
   certificates,
@@ -68,7 +68,7 @@ function Stack({ items }: { items: string[] }) {
   );
 }
 
-export function Hero({ onRecruiter }: { onRecruiter: () => void }) {
+export function Hero() {
   const { tr } = useLang();
   const h = tr.hero;
   return (
@@ -90,9 +90,6 @@ export function Hero({ onRecruiter }: { onRecruiter: () => void }) {
             <a className="btn solid" href="#featured">
               {h.seeWork} →
             </a>
-            <button className="btn" type="button" onClick={onRecruiter}>
-              {tr.recruiterMode} · {tr.seconds}
-            </button>
             <a className="btn" href={cvPath} download>
               {h.cvPdf} ↓
             </a>
@@ -105,6 +102,17 @@ export function Hero({ onRecruiter }: { onRecruiter: () => void }) {
                 <small>{p.note}</small>
               </div>
             ))}
+          </div>
+          <div className="skills reveal">
+            <h3 className="lbl">{h.stackTitle}</h3>
+            <dl className="kv">
+              {h.stack.map(([term, text]) => (
+                <Fragment key={term}>
+                  <dt>{term}</dt>
+                  <dd>{text}</dd>
+                </Fragment>
+              ))}
+            </dl>
           </div>
         </div>
       </div>

@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
-import { CertificateViewer, RecruiterDialog } from "@/components/portfolio/Dialogs";
+import { CertificateViewer } from "@/components/portfolio/Dialogs";
 import { LangContext } from "@/components/portfolio/lang";
 import { MobileHeader, Sidebar } from "@/components/portfolio/Navigation";
 import {
@@ -72,7 +72,6 @@ function useReveal(lang: Lang) {
 
 function Index() {
   const [lang, setLangState] = useState<Lang>("en");
-  const [recruiter, setRecruiter] = useState(false);
   const [certificate, setCertificate] = useState<number | null>(null);
 
   useEffect(() => {
@@ -87,10 +86,9 @@ function Index() {
     localStorage.setItem("lang", l);
   };
 
-  // Shareable links: #recruiter and #cert-1 … #cert-9.
+  // Shareable links: #cert-1 … #cert-9.
   useEffect(() => {
     const open = () => {
-      if (window.location.hash === "#recruiter") setRecruiter(true);
       const match = /^#cert-(\d)$/.exec(window.location.hash);
       const index = match ? Number(match[1]) - 1 : -1;
       if (index >= 0 && index < certificates.length) setCertificate(index);
@@ -102,24 +100,16 @@ function Index() {
 
   useReveal(lang);
 
-  const closeRecruiter = () => {
-    setRecruiter(false);
-    if (window.location.hash === "#recruiter") {
-      window.history.replaceState(null, "", window.location.pathname + window.location.search);
-    }
-  };
-  const openRecruiter = () => setRecruiter(true);
-
   return (
     <LangContext.Provider value={{ lang, setLang }}>
       <a className="skip" href="#featured">
         {t[lang].skip}
       </a>
       <div className="shell">
-        <Sidebar onRecruiter={openRecruiter} />
-        <MobileHeader onRecruiter={openRecruiter} />
+        <Sidebar />
+        <MobileHeader />
         <main id="content">
-          <Hero onRecruiter={openRecruiter} />
+          <Hero />
           <Featured />
           <Lab />
           <Certificates onOpen={setCertificate} />
@@ -128,7 +118,6 @@ function Index() {
           <Contact />
         </main>
       </div>
-      <RecruiterDialog open={recruiter} onClose={closeRecruiter} />
       <CertificateViewer index={certificate} onChange={setCertificate} />
     </LangContext.Provider>
   );

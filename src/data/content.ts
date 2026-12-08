@@ -772,9 +772,6 @@ export const t = {
     portraitAlt: "Portrait of Stefan Badev",
     viewWork: "View Work",
     downloadCv: "Download CV",
-    recruiterMode: "Recruiter Mode",
-    recruiterShort: "Recruiter",
-    seconds: "60 s",
     nav: {
       overview: "Overview",
       featured: "Featured",
@@ -785,6 +782,18 @@ export const t = {
       contact: "Contact",
     },
     hero: {
+      stackTitle: "Stack & languages",
+      stack: [
+        [
+          "AI & LLM",
+          "OpenAI API, RAG, embeddings, ChromaDB, LangGraph, prompt engineering, agents",
+        ],
+        ["Automation", "n8n, Make, Zapier, webhooks, REST APIs, Google Sheets"],
+        ["Dev", "Python, JavaScript, TypeScript, React, Next.js, Tailwind"],
+        ["Data", "PostgreSQL, Supabase (Auth, RLS), Neon, Drizzle ORM"],
+        ["Tools", "Claude Code, Codex, Copilot, Git, GitHub, Netlify, Vercel"],
+        ["Languages", "Bulgarian (native), English (B2)"],
+      ] as Pair[],
       before: "I build ",
       mark: "AI workflows",
       after: ", automations and full-stack web apps.",
@@ -886,59 +895,6 @@ export const t = {
       cvLink: "English CV (PDF)",
     },
     footer: "Stefan Badev · Sofia, Bulgaria",
-    recruiter: {
-      eyebrow: "Recruiter mode · 60-second overview",
-      title: "Stefan Badev · Junior AI & Automation Developer",
-      summary:
-        "Open to junior roles in AI integration, automation and full-stack development. Sofia, Bulgaria.",
-      close: "Close overview",
-      downloadCv: "Download CV (PDF)",
-      role: "Role",
-      facts: [
-        [
-          "Target",
-          "Junior AI & Automation Developer: LLM integrations, RAG, AI agents, workflow automation, full-stack",
-        ],
-        ["Languages", "Bulgarian (native), English (B2)"],
-        ["Background", "QA testing, IT support and client delivery before software"],
-      ] as Pair[],
-      topTitle: "Top 3 projects",
-      top: [
-        {
-          id: "pdf-ai-assistant",
-          title: "PDF AI Assistant",
-          text: "RAG pipeline: PDF → embeddings in ChromaDB → grounded answers, with text, image and audio output.",
-          stack: ["Python", "OpenAI API", "ChromaDB"],
-        },
-        {
-          id: "career-strategist",
-          title: "AI Career Project Strategist",
-          text: "Multi-agent LangGraph workflow with a human-in-the-loop review before the final answer.",
-          stack: ["Python", "LangGraph", "LangChain"],
-        },
-        {
-          id: "n8n",
-          title: "Daily Quote Image",
-          text: "n8n workflow: Gemini text and image, lettering added in n8n, Slack, manual posting.",
-          stack: ["n8n", "Gemini", "Slack"],
-        },
-      ],
-      details: "Details",
-      alsoTitle: "Also",
-      also: "Chefo's Recipes (Next.js, Expo, Neon) · Make and Zapier automations · 7 live sites",
-      stackTitle: "Stack",
-      stack: [
-        [
-          "AI & LLM",
-          "OpenAI API, RAG, embeddings, ChromaDB, LangGraph, prompt engineering, agents",
-        ],
-        ["Automation", "n8n, Make, Zapier, webhooks, REST APIs, Google Sheets"],
-        ["Dev", "Python, JavaScript, TypeScript, React, Next.js, Tailwind"],
-        ["Data", "PostgreSQL, Supabase (Auth, RLS), Neon, Drizzle ORM"],
-        ["Tools", "Claude Code, Codex, Copilot, Git, GitHub, Netlify, Vercel"],
-      ] as Pair[],
-      certsTitle: "SoftUni AI certificates · 9 · all 6.00 / 6.00",
-    },
   },
   bg: {
     skip: "Към съдържанието",
@@ -958,9 +914,6 @@ export const t = {
     portraitAlt: "Портрет на Стефан Бадев",
     viewWork: "Виж проектите",
     downloadCv: "Изтегли CV",
-    recruiterMode: "За рекрутъри",
-    recruiterShort: "Рекрутър",
-    seconds: "60 сек",
     nav: {
       overview: "Начало",
       featured: "Избрани",
@@ -971,6 +924,18 @@ export const t = {
       contact: "Контакт",
     },
     hero: {
+      stackTitle: "Технологии и езици",
+      stack: [
+        [
+          "AI и LLM",
+          "OpenAI API, RAG, embeddings, ChromaDB, LangGraph, prompt engineering, агенти",
+        ],
+        ["Автоматизация", "n8n, Make, Zapier, webhooks, REST API, Google Sheets"],
+        ["Разработка", "Python, JavaScript, TypeScript, React, Next.js, Tailwind"],
+        ["Данни", "PostgreSQL, Supabase (Auth, RLS), Neon, Drizzle ORM"],
+        ["Инструменти", "Claude Code, Codex, Copilot, Git, GitHub, Netlify, Vercel"],
+        ["Езици", "български (роден), английски (B2)"],
+      ] as Pair[],
       before: "Изграждам ",
       mark: "AI workflows",
       after: ", автоматизации и full-stack уеб приложения.",
@@ -1073,58 +1038,5 @@ export const t = {
       cvLink: "CV на английски (PDF)",
     },
     footer: "Стефан Бадев · София, България",
-    recruiter: {
-      eyebrow: "За рекрутъри · преглед за 60 секунди",
-      title: "Стефан Бадев · Junior AI & Automation Developer",
-      summary:
-        "Отворен за junior позиции в AI интеграции, автоматизация и full-stack разработка. София, България.",
-      close: "Затвори прегледа",
-      downloadCv: "Изтегли CV (PDF)",
-      role: "Роля",
-      facts: [
-        [
-          "Цел",
-          "Junior AI & Automation Developer: LLM интеграции, RAG, AI агенти, автоматизации, full-stack",
-        ],
-        ["Езици", "български (роден), английски (B2)"],
-        ["Опит преди", "QA тестване, IT поддръжка и работа с клиенти"],
-      ] as Pair[],
-      topTitle: "Топ 3 проекта",
-      top: [
-        {
-          id: "pdf-ai-assistant",
-          title: "PDF AI Assistant",
-          text: "RAG pipeline: PDF → embeddings в ChromaDB → обосновани отговори с текст, изображение и аудио.",
-          stack: ["Python", "OpenAI API", "ChromaDB"],
-        },
-        {
-          id: "career-strategist",
-          title: "AI Career Project Strategist",
-          text: "Мулти-агентен LangGraph workflow с човешки преглед преди финалния отговор.",
-          stack: ["Python", "LangGraph", "LangChain"],
-        },
-        {
-          id: "n8n",
-          title: "Daily Quote Image",
-          text: "n8n workflow: текст и картина от Gemini, надпис в n8n, Slack, ръчно публикуване.",
-          stack: ["n8n", "Gemini", "Slack"],
-        },
-      ],
-      details: "Виж",
-      alsoTitle: "Още",
-      also: "Chefo's Recipes (Next.js, Expo, Neon) · Make и Zapier автоматизации · 7 живи сайта",
-      stackTitle: "Технологии",
-      stack: [
-        [
-          "AI и LLM",
-          "OpenAI API, RAG, embeddings, ChromaDB, LangGraph, prompt engineering, агенти",
-        ],
-        ["Автоматизация", "n8n, Make, Zapier, webhooks, REST API, Google Sheets"],
-        ["Разработка", "Python, JavaScript, TypeScript, React, Next.js, Tailwind"],
-        ["Данни", "PostgreSQL, Supabase (Auth, RLS), Neon, Drizzle ORM"],
-        ["Инструменти", "Claude Code, Codex, Copilot, Git, GitHub, Netlify, Vercel"],
-      ] as Pair[],
-      certsTitle: "AI сертификати от SoftUni · 9 · всички 6.00 / 6.00",
-    },
   },
 };

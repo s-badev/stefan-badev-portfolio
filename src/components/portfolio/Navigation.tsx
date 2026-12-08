@@ -29,7 +29,7 @@ function useActiveSection() {
   return active;
 }
 
-export function Sidebar({ onRecruiter }: { onRecruiter: () => void }) {
+export function Sidebar() {
   const { tr } = useLang();
   const active = useActiveSection();
   return (
@@ -54,9 +54,6 @@ export function Sidebar({ onRecruiter }: { onRecruiter: () => void }) {
         <a className="btn on-navy" href={cvPath} download>
           {tr.downloadCv}
         </a>
-        <button className="btn gold" type="button" onClick={onRecruiter}>
-          {tr.recruiterMode} <span className="tag">{tr.seconds}</span>
-        </button>
       </div>
       <nav aria-label={tr.sectionsNav}>
         {sections.map((id, i) => (
@@ -84,7 +81,7 @@ export function Sidebar({ onRecruiter }: { onRecruiter: () => void }) {
 }
 
 /** Sticky bar and intro panel for screens below 1024px. */
-export function MobileHeader({ onRecruiter }: { onRecruiter: () => void }) {
+export function MobileHeader() {
   const { tr } = useLang();
   const [open, setOpen] = useState(false);
   return (
@@ -95,9 +92,6 @@ export function MobileHeader({ onRecruiter }: { onRecruiter: () => void }) {
             {tr.firstName} {tr.lastName}
             <small>{tr.shortRole}</small>
           </div>
-          <button className="tb-btn gold" type="button" onClick={onRecruiter}>
-            {tr.recruiterShort}
-          </button>
           <button
             className="tb-btn"
             type="button"
