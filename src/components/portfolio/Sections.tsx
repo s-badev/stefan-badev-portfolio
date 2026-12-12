@@ -3,6 +3,7 @@ import {
   career,
   certificates,
   cvPath,
+  digestCard,
   featured,
   lab,
   learning,
@@ -270,6 +271,17 @@ export function Lab() {
         {lab.map((p) => (
           <Card key={p.id} p={p} />
         ))}
+        <article className="card wide reveal" id="lab-digest">
+          <div className="cbody">
+            <div className="tagrow">
+              <span className="tag">{tr.lab.tags.automation}</span>
+            </div>
+            <h3>{digestCard.title}</h3>
+            <p>{digestCard.description[lang]}</p>
+            <FlowBox key={lang} id="digest" />
+            <Stack items={digestCard.stack} />
+          </div>
+        </article>
         <article className="card wide reveal" id="lab-make">
           <div className="cbody">
             <div className="tagrow">
