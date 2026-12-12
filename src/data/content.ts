@@ -303,7 +303,7 @@ export const lab: LabProject[] = [
     },
     stack: ["JavaScript", "HTML", "CSS", "localStorage"],
     image: "/images/projects/bookbuddy.webp",
-    liveUrl: "https://bookbuddy-bg.netlify.app/",
+    liveUrl: "https://bookbuddy-bg.netlify.app/index.html?demo=1",
     githubUrl: "https://github.com/s-badev/BookBuddy",
   },
   {

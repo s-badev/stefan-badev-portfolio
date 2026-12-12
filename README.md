@@ -52,7 +52,7 @@
 | **Chefo Books** | An illustrated book library with a page-flip reader | [Code](https://github.com/s-badev/chefo-books) · [Demo](https://chefo-book.netlify.app) |
 | **Chefo — Visual Worlds** | A bilingual photography and AI visual story portfolio | [Code](https://github.com/s-badev/chefo-visual-worlds) · [Demo](https://chefo-visual-worlds.vercel.app) |
 | **Sunny Beach & Beyond** | A bilingual coastal travel guide with a map and route builder | [Code](https://github.com/s-badev/sunny-beach-beyond) |
-| **BookBuddy** | A personal reading tracker with progress and browser storage | [Code](https://github.com/s-badev/BookBuddy) · [Demo](https://bookbuddy-bg.netlify.app/) |
+| **BookBuddy** | A personal reading tracker with progress and browser storage | [Code](https://github.com/s-badev/BookBuddy) · [Demo](https://bookbuddy-bg.netlify.app/index.html?demo=1) |
 | **Oracul** | A Bulgarian tarot and crystals almanac | [Code](https://github.com/s-badev/oracul-taro) · [Demo](https://oracul-taro.lovable.app/) |
 | **Weekly Slack Digest** | A scheduled n8n workflow that turns a week of Slack bot reports into an AI-summarised A4 PDF | — |
 | **AI Email Automation — Make** | Email processing with OpenAI, Google Sheets logging and notifications | [Workflow](src/assets/make-workflow.webp) |
