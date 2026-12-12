@@ -24,10 +24,9 @@
 | --- | --- |
 | ![Desktop overview with the profile sidebar, headline and key figures](docs/screenshots/portfolio-desktop.webp) | ![More builds section with project cards](docs/screenshots/projects-desktop.webp) |
 
-<p align="center">
-  <img src="docs/screenshots/portfolio-mobile-bg.webp" alt="Bulgarian portfolio on a mobile screen" width="260" /><br />
-  <sub>Mobile portfolio in Bulgarian</sub>
-</p>
+### Mobile views
+
+![Bulgarian mobile views of the portfolio overview, featured projects and more builds](docs/screenshots/mobile-gallery.webp)
 
 ---
 
