@@ -25,7 +25,7 @@ export const sections = [
 ] as const;
 export type SectionId = (typeof sections)[number];
 
-export type FlowId = "pdf" | "career" | "n8n" | "make";
+export type FlowId = "pdf" | "career" | "n8n" | "digest" | "make";
 
 /* ---------- featured projects ---------- */
 export type FeaturedProject = {
@@ -303,7 +303,7 @@ export const lab: LabProject[] = [
     },
     stack: ["JavaScript", "HTML", "CSS", "localStorage"],
     image: "/images/projects/bookbuddy.webp",
-    liveUrl: "https://bookbuddy-bg.netlify.app/",
+    liveUrl: "https://bookbuddy-bg.netlify.app/index.html?demo=1",
     githubUrl: "https://github.com/s-badev/BookBuddy",
   },
   {
@@ -320,6 +320,15 @@ export const lab: LabProject[] = [
     githubUrl: "https://github.com/s-badev/oracul-taro",
   },
 ];
+
+export const digestCard = {
+  title: "Weekly Slack Digest · n8n",
+  description: {
+    en: "Every Sunday at 14:00, a 20-node workflow reads a week of bot reports from 17 Slack channels, threads included. Gemini merges repeated items, code drops any link that is not in the source messages, and an A4 PDF report is posted back to Slack.",
+    bg: "Всяка неделя в 14:00 workflow с 20 възела чете едноседмични доклади на ботове от 17 Slack канала, заедно с нишките. Gemini обединява повторенията, код маха всеки линк, който го няма в изходните съобщения, а A4 PDF отчетът се публикува обратно в Slack.",
+  },
+  stack: ["n8n", "Slack API", "Gemini", "JavaScript", "PDFShift", "HTML / CSS"],
+};
 
 export const makeCard = {
   title: "AI Email Automation · Make",
@@ -512,6 +521,59 @@ export const flows: Record<FlowId, Flow> = {
             },
           },
         ],
+      },
+    ],
+  },
+  digest: {
+    steps: [
+      {
+        name: { en: "Sunday 14:00", bg: "Неделя 14:00" },
+        text: {
+          en: "The run starts and sets a 7-day window, Europe/Sofia.",
+          bg: "Изпълнението тръгва и задава 7-дневен период, Europe/Sofia.",
+        },
+      },
+      {
+        name: same("Slack"),
+        text: {
+          en: "Reads 17 channels and their threads, keeping bot messages only.",
+          bg: "Чете 17 канала и нишките им, като оставя само съобщенията на ботове.",
+        },
+      },
+      {
+        name: { en: "Deduplicate", bg: "Дубликати" },
+        text: {
+          en: "Exact repeats are removed and messages are grouped by topic.",
+          bg: "Точните повторения се махат и съобщенията се групират по теми.",
+        },
+      },
+      {
+        name: same("Gemini"),
+        text: {
+          en: "One request per topic returns structured JSON and merges the same item from different reports.",
+          bg: "По една заявка на тема връща структуриран JSON и обединява едно и също нещо от различни доклади.",
+        },
+      },
+      {
+        name: { en: "Checks", bg: "Проверки" },
+        text: {
+          en: "Links missing from the sources and past deadlines are dropped.",
+          bg: "Линковете, които ги няма в източниците, и изтеклите срокове отпадат.",
+        },
+      },
+      {
+        name: same("PDF"),
+        text: {
+          en: "The report is rendered as HTML and converted to A4 with PDFShift.",
+          bg: "Отчетът се сглобява като HTML и PDFShift го превръща в A4.",
+        },
+      },
+      {
+        name: { en: "Post to Slack", bg: "Пращане в Slack" },
+        text: {
+          en: "The file is uploaded with a short summary.",
+          bg: "Файлът се качва с кратко обобщение.",
+        },
       },
     ],
   },
@@ -817,8 +879,8 @@ export const t = {
       proof: [
         { value: "9", label: "SoftUni AI certificates", note: "All 6.00 / 6.00 · verifiable" },
         { value: "7", label: "live sites you can open", note: "Checked Dec 8, 2026" },
-        { value: "12", label: "projects shown", note: "5 featured · 7 more" },
-        { value: "4", label: "automations", note: "n8n · Make · Zapier ×2" },
+        { value: "13", label: "projects shown", note: "5 featured · 8 more" },
+        { value: "5", label: "automations", note: "n8n ×2 · Make · Zapier ×2" },
       ],
     },
     featured: {
@@ -830,7 +892,7 @@ export const t = {
     lab: {
       eyebrow: "The lab",
       title: "More builds",
-      intro: "Smaller and personal projects, plus one more automation.",
+      intro: "Smaller and personal projects, plus two more automations.",
       tags: { creative: "Creative", app: "App", automation: "Automation" },
       noLiveHost: "no live link yet",
       noLiveNote: "No live URL yet.",
@@ -961,8 +1023,8 @@ export const t = {
       proof: [
         { value: "9", label: "AI сертификата от SoftUni", note: "Всички 6.00 / 6.00 · проверими" },
         { value: "7", label: "живи сайта, които можеш да отвориш", note: "Проверени на 8.12.2026" },
-        { value: "12", label: "показани проекта", note: "5 избрани · 7 още" },
-        { value: "4", label: "автоматизации", note: "n8n · Make · Zapier ×2" },
+        { value: "13", label: "показани проекта", note: "5 избрани · 8 още" },
+        { value: "5", label: "автоматизации", note: "n8n ×2 · Make · Zapier ×2" },
       ],
     },
     featured: {
@@ -974,7 +1036,7 @@ export const t = {
     lab: {
       eyebrow: "Лаборатория",
       title: "Още проекти",
-      intro: "По-малки и лични проекти и още една автоматизация.",
+      intro: "По-малки и лични проекти и още две автоматизации.",
       tags: { creative: "Творчески", app: "Приложение", automation: "Автоматизация" },
       noLiveHost: "още няма линк",
       noLiveNote: "Още не е публикуван.",

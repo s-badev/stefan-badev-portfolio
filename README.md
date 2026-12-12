@@ -2,7 +2,7 @@
 
 **Live site:** https://stefan-badev-portfolio.netlify.app/
 
-[![Explore the projects](https://img.shields.io/badge/Portfolio-12%20Projects-183858?style=for-the-badge)](#-project-showcase)
+[![Explore the projects](https://img.shields.io/badge/Portfolio-13%20Projects-183858?style=for-the-badge)](#-project-showcase)
 [![English CV](https://img.shields.io/badge/CV-English%20PDF-9E772A?style=for-the-badge)](public/cv/stefan-badev-cv-en.pdf)
 
 [![React 19](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)](https://react.dev/)
@@ -12,9 +12,9 @@
 [![Tailwind CSS 4](https://img.shields.io/badge/Tailwind%20CSS-4-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![BG / EN](https://img.shields.io/badge/Interface-BG%20%2F%20EN-145E75)](#-highlights)
 
-> **Стефан Бадев · AI интеграции, автоматизации и full-stack разработка.** Двуезично портфолио с 12 проекта: RAG асистент за PDF документи, многоагентен workflow с човешки преглед, n8n и Make автоматизации, уеб приложения и 9 AI сертификата от SoftUni.
+> **Стефан Бадев · AI интеграции, автоматизации и full-stack разработка.** Двуезично портфолио с 13 проекта: RAG асистент за PDF документи, многоагентен workflow с човешки преглед, n8n и Make автоматизации, уеб приложения и 9 AI сертификата от SoftUni.
 
-**Stefan Badev’s portfolio** shows five featured projects and seven smaller builds across AI integrations, workflow automation and web development, plus nine verifiable SoftUni AI certificates. Where available, projects link to source code, Google Colab notebooks and live demos.
+**Stefan Badev’s portfolio** shows five featured projects and eight smaller builds across AI integrations, workflow automation and web development, plus nine verifiable SoftUni AI certificates. Where available, projects link to source code, Google Colab notebooks and live demos.
 
 ---
 
@@ -32,8 +32,8 @@
 
 ## ✨ Highlights
 
-- **Five featured projects** and **seven more builds** with stacks and links.
-- **Run workflow demos** for four projects: simulated walkthroughs with sample data, with no AI calls.
+- **Five featured projects** and **eight more builds** with stacks and links.
+- **Run workflow demos** for five projects: simulated walkthroughs with sample data, with no AI calls.
 - **Stack and languages** in one block under the key figures.
 - **Nine certificates and one honorable mention** with an enlarged view and verification links (`/#cert-1` … `/#cert-10`).
 - **English and Bulgarian** content. The language switch remembers the choice in the browser.
@@ -52,8 +52,9 @@
 | **Chefo Books** | An illustrated book library with a page-flip reader | [Code](https://github.com/s-badev/chefo-books) · [Demo](https://chefo-book.netlify.app) |
 | **Chefo — Visual Worlds** | A bilingual photography and AI visual story portfolio | [Code](https://github.com/s-badev/chefo-visual-worlds) · [Demo](https://chefo-visual-worlds.vercel.app) |
 | **Sunny Beach & Beyond** | A bilingual coastal travel guide with a map and route builder | [Code](https://github.com/s-badev/sunny-beach-beyond) |
-| **BookBuddy** | A personal reading tracker with progress and browser storage | [Code](https://github.com/s-badev/BookBuddy) · [Demo](https://bookbuddy-bg.netlify.app/) |
+| **BookBuddy** | A personal reading tracker with progress and browser storage | [Code](https://github.com/s-badev/BookBuddy) · [Demo](https://bookbuddy-bg.netlify.app/index.html?demo=1) |
 | **Oracul** | A Bulgarian tarot and crystals almanac | [Code](https://github.com/s-badev/oracul-taro) · [Demo](https://oracul-taro.lovable.app/) |
+| **Weekly Slack Digest** | A scheduled n8n workflow that turns a week of Slack bot reports into an AI-summarised A4 PDF | — |
 | **AI Email Automation — Make** | Email processing with OpenAI, Google Sheets logging and notifications | [Workflow](src/assets/make-workflow.webp) |
 
 Two Zapier coursework automations are mentioned on the page: [inbox alerts](src/assets/zapier-inbox-workflow.webp) and a [product chatbot](src/assets/zapier-vitamin-workflow.webp).
@@ -66,7 +67,7 @@ Two Zapier coursework automations are mentioned on the page: [inbox alerts](src/
 | --- | --- | --- |
 | Overview | `/#overview` | Headline and key figures |
 | Featured | `/#featured` | Five case studies |
-| More builds | `/#lab` | Smaller projects and the Make automation |
+| More builds | `/#lab` | Smaller projects and the n8n digest and Make automations |
 | Certificates | `/#certificates` | SoftUni AI certificates |
 | How I Work | `/#how` | Plan, build with AI, review and test |
 | Journey | `/#journey` | Career and learning timelines |
